@@ -655,7 +655,7 @@ def _draw_boxen(
             if values.size == 0:
                 continue
             levels = _percentiles(values, depth)
-            quantiles = np.quantile(values, levels)
+            quantiles = np.atleast_1d(np.quantile(values, levels))
             color = palette[idx % len(palette)]
             median = float(np.median(values))
             half_height = (np.max(values) - np.min(values)) / 50.0
@@ -703,7 +703,7 @@ def _draw_boxen(
                 if values.size == 0:
                     continue
                 levels = _percentiles(values, depth)
-                quantiles = np.quantile(values, levels)
+                quantiles = np.atleast_1d(np.quantile(values, levels))
                 color = palette[g_idx % len(palette)]
                 median = float(np.median(values))
                 half_height = (np.max(values) - np.min(values)) / 50.0
