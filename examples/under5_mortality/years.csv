@@ -1,0 +1,589 @@
+country,year,value
+Afghanistan,1990,181.4
+Albania,1990,40.6
+Algeria,1990,51.6
+Andorra,1990,13.0
+Angola,1990,212.7
+Antigua and Barbuda,1990,13.6
+Argentina,1990,28.8
+Armenia,1990,48.7
+Australia,1990,9.2
+Austria,1990,9.5
+Azerbaijan,1990,95.4
+"Bahamas, The",1990,23.3
+Bahrain,1990,23.0
+Bangladesh,1990,146.5
+Barbados,1990,18.1
+Belarus,1990,15.2
+Belgium,1990,10.0
+Belize,1990,39.4
+Benin,1990,171.2
+Bhutan,1990,128.0
+Bolivia,1990,117.8
+Bosnia and Herzegovina,1990,18.2
+Botswana,1990,51.5
+Brazil,1990,62.8
+British Virgin Islands,1990,22.9
+Brunei Darussalam,1990,13.3
+Bulgaria,1990,18.4
+Burkina Faso,1990,196.6
+Burundi,1990,168.6
+Cabo Verde,1990,56.4
+Cambodia,1990,116.3
+Cameroon,1990,137.4
+Canada,1990,8.3
+Central African Republic,1990,178.6
+Chad,1990,211.4
+Chile,1990,19.0
+China,1990,53.6
+Colombia,1990,35.8
+Comoros,1990,120.5
+"Congo, Dem. Rep.",1990,180.0
+"Congo, Rep.",1990,91.5
+Costa Rica,1990,16.9
+Cote d'Ivoire,1990,153.6
+Croatia,1990,12.9
+Cuba,1990,13.5
+Cyprus,1990,11.2
+Czechia,1990,12.2
+Denmark,1990,8.9
+Djibouti,1990,115.3
+Dominica,1990,18.5
+Dominican Republic,1990,59.3
+Ecuador,1990,53.7
+"Egypt, Arab Rep.",1990,86.0
+El Salvador,1990,59.5
+Equatorial Guinea,1990,176.7
+Eritrea,1990,153.4
+Estonia,1990,17.7
+Eswatini,1990,66.3
+Ethiopia,1990,202.0
+Fiji,1990,28.8
+Finland,1990,6.7
+France,1990,9.0
+Gabon,1990,84.3
+"Gambia, The",1990,166.2
+Georgia,1990,47.3
+Germany,1990,8.5
+Ghana,1990,127.6
+Greece,1990,10.5
+Grenada,1990,22.4
+Guatemala,1990,80.0
+Guinea,1990,233.4
+Guinea-Bissau,1990,223.7
+Guyana,1990,61.4
+Haiti,1990,144.5
+Honduras,1990,58.3
+Hungary,1990,17.2
+Iceland,1990,6.4
+India,1990,127.0
+Indonesia,1990,83.2
+"Iran, Islamic Rep.",1990,58.0
+Iraq,1990,81.4
+Ireland,1990,9.2
+Israel,1990,11.5
+Italy,1990,9.7
+Jamaica,1990,28.0
+Japan,1990,6.3
+Jordan,1990,35.6
+Kazakhstan,1990,51.1
+Kenya,1990,101.4
+Kiribati,1990,91.2
+"Korea, Dem. People's Rep.",1990,40.7
+"Korea, Rep.",1990,15.7
+Kosovo,1990,104.4
+Kuwait,1990,17.2
+Kyrgyz Republic,1990,64.5
+Lao PDR,1990,148.9
+Latvia,1990,16.9
+Lebanon,1990,31.9
+Lesotho,1990,84.5
+Liberia,1990,270.0
+Libya,1990,42.1
+Lithuania,1990,15.0
+Luxembourg,1990,8.8
+Madagascar,1990,154.8
+Malawi,1990,243.5
+Malaysia,1990,16.6
+Maldives,1990,87.0
+Mali,1990,233.3
+Malta,1990,11.4
+Marshall Islands,1990,47.8
+Mauritania,1990,116.5
+Mauritius,1990,23.1
+Mexico,1990,44.9
+"Micronesia, Fed. Sts.",1990,49.2
+Moldova,1990,33.5
+Monaco,1990,7.8
+Mongolia,1990,106.1
+Montenegro,1990,16.5
+Morocco,1990,81.1
+Mozambique,1990,235.1
+Myanmar,1990,114.6
+Namibia,1990,73.6
+Naoero,1990,66.9
+Nepal,1990,138.4
+Netherlands,1990,8.3
+New Zealand,1990,11.2
+Nicaragua,1990,68.6
+Niger,1990,332.4
+Nigeria,1990,207.6
+North Macedonia,1990,36.5
+Norway,1990,8.7
+Oman,1990,39.4
+Pakistan,1990,140.4
+Palau,1990,35.5
+Panama,1990,30.4
+Papua New Guinea,1990,85.0
+Paraguay,1990,45.6
+Peru,1990,80.6
+Philippines,1990,55.8
+Poland,1990,17.4
+Portugal,1990,14.7
+Qatar,1990,20.8
+Romania,1990,30.9
+Russian Federation,1990,21.6
+Rwanda,1990,150.7
+Samoa,1990,29.6
+San Marino,1990,12.7
+Sao Tome and Principe,1990,108.7
+Saudi Arabia,1990,44.1
+Senegal,1990,137.2
+Serbia,1990,28.0
+Seychelles,1990,16.3
+Sierra Leone,1990,258.0
+Singapore,1990,7.7
+Slovak Republic,1990,14.7
+Slovenia,1990,10.4
+Solomon Islands,1990,38.1
+"Somalia, Fed. Rep.",1990,180.4
+South Africa,1990,58.1
+South Sudan,1990,301.3
+Spain,1990,9.2
+Sri Lanka,1990,23.3
+St. Kitts and Nevis,1990,30.3
+St. Lucia,1990,20.8
+St. Vincent and the Grenadines,1990,23.8
+Sudan,1990,130.9
+Suriname,1990,44.8
+Sweden,1990,7.0
+Switzerland,1990,8.2
+Syrian Arab Republic,1990,36.9
+Tajikistan,1990,99.2
+Tanzania,1990,167.9
+Thailand,1990,36.9
+Timor-Leste,1990,228.0
+Togo,1990,147.3
+Tonga,1990,22.1
+Trinidad and Tobago,1990,32.3
+Tunisia,1990,54.9
+Turkiye,1990,73.9
+Turkmenistan,1990,77.9
+Turks and Caicos Islands,1990,20.8
+Tuvalu,1990,54.0
+Uganda,1990,182.2
+Ukraine,1990,19.2
+United Arab Emirates,1990,15.1
+United Kingdom,1990,9.3
+United States,1990,11.2
+Uruguay,1990,23.6
+Uzbekistan,1990,69.8
+Vanuatu,1990,35.1
+"Venezuela, RB",1990,29.6
+Viet Nam,1990,51.6
+West Bank and Gaza,1990,45.1
+"Yemen, Rep.",1990,125.2
+Zambia,1990,180.7
+Zimbabwe,1990,84.0
+Afghanistan,2005,109.3
+Albania,2005,20.0
+Algeria,2005,33.9
+Andorra,2005,5.9
+Angola,2005,131.5
+Antigua and Barbuda,2005,13.3
+Argentina,2005,16.7
+Armenia,2005,23.9
+Australia,2005,5.7
+Austria,2005,4.9
+Azerbaijan,2005,52.1
+"Bahamas, The",2005,16.9
+Bahrain,2005,10.6
+Bangladesh,2005,63.0
+Barbados,2005,14.8
+Belarus,2005,8.7
+Belgium,2005,5.0
+Belize,2005,21.0
+Benin,2005,119.7
+Bhutan,2005,56.7
+Bolivia,2005,51.0
+Bosnia and Herzegovina,2005,7.4
+Botswana,2005,70.8
+Brazil,2005,24.6
+British Virgin Islands,2005,15.9
+Brunei Darussalam,2005,9.5
+Bulgaria,2005,13.3
+Burkina Faso,2005,150.8
+Burundi,2005,123.7
+Cabo Verde,2005,28.0
+Cambodia,2005,64.4
+Cameroon,2005,127.6
+Canada,2005,6.1
+Central African Republic,2005,147.9
+Chad,2005,165.4
+Chile,2005,9.1
+China,2005,24.0
+Colombia,2005,21.4
+Comoros,2005,65.8
+"Congo, Dem. Rep.",2005,124.4
+"Congo, Rep.",2005,85.7
+Costa Rica,2005,11.3
+Cote d'Ivoire,2005,121.2
+Croatia,2005,6.7
+Cuba,2005,7.1
+Cyprus,2005,4.7
+Czechia,2005,4.4
+Denmark,2005,4.8
+Djibouti,2005,86.9
+Dominica,2005,21.6
+Dominican Republic,2005,36.0
+Ecuador,2005,23.6
+"Egypt, Arab Rep.",2005,37.0
+El Salvador,2005,24.0
+Equatorial Guinea,2005,132.3
+Eritrea,2005,67.5
+Estonia,2005,7.1
+Eswatini,2005,117.0
+Ethiopia,2005,108.3
+Fiji,2005,23.3
+Finland,2005,3.7
+France,2005,4.6
+Gabon,2005,63.6
+"Gambia, The",2005,90.7
+Georgia,2005,23.3
+Germany,2005,4.7
+Ghana,2005,82.0
+Greece,2005,4.6
+Grenada,2005,14.8
+Guatemala,2005,42.4
+Guinea,2005,137.0
+Guinea-Bissau,2005,145.3
+Guyana,2005,41.6
+Haiti,2005,88.4
+Honduras,2005,29.8
+Hungary,2005,7.5
+Iceland,2005,3.1
+India,2005,74.3
+Indonesia,2005,40.7
+"Iran, Islamic Rep.",2005,26.5
+Iraq,2005,39.7
+Ireland,2005,5.2
+Israel,2005,5.6
+Italy,2005,4.5
+Jamaica,2005,19.1
+Japan,2005,3.7
+Jordan,2005,22.0
+Kazakhstan,2005,31.0
+Kenya,2005,71.2
+Kiribati,2005,60.1
+"Korea, Dem. People's Rep.",2005,33.3
+"Korea, Rep.",2005,5.6
+Kosovo,2005,30.6
+Kuwait,2005,11.8
+Kyrgyz Republic,2005,39.2
+Lao PDR,2005,77.7
+Latvia,2005,10.5
+Lebanon,2005,15.3
+Lesotho,2005,114.6
+Liberia,2005,134.9
+Libya,2005,23.1
+Lithuania,2005,9.0
+Luxembourg,2005,3.5
+Madagascar,2005,84.1
+Malawi,2005,109.7
+Malaysia,2005,8.3
+Maldives,2005,21.6
+Mali,2005,160.1
+Malta,2005,6.9
+Marshall Islands,2005,41.3
+Mauritania,2005,72.5
+Mauritius,2005,15.6
+Mexico,2005,22.1
+"Micronesia, Fed. Sts.",2005,35.9
+Moldova,2005,20.1
+Monaco,2005,4.5
+Mongolia,2005,40.5
+Montenegro,2005,10.6
+Morocco,2005,41.4
+Mozambique,2005,125.7
+Myanmar,2005,76.3
+Namibia,2005,71.0
+Naoero,2005,34.0
+Nepal,2005,60.0
+Netherlands,2005,5.3
+New Zealand,2005,6.6
+Nicaragua,2005,29.7
+Niger,2005,171.4
+Nigeria,2005,145.8
+North Macedonia,2005,13.7
+Norway,2005,4.1
+Oman,2005,12.9
+Pakistan,2005,96.0
+Palau,2005,22.1
+Panama,2005,21.9
+Papua New Guinea,2005,65.9
+Paraguay,2005,29.7
+Peru,2005,26.6
+Philippines,2005,32.8
+Poland,2005,7.6
+Portugal,2005,4.7
+Qatar,2005,10.4
+Romania,2005,18.2
+Russian Federation,2005,13.9
+Rwanda,2005,104.5
+Samoa,2005,19.0
+San Marino,2005,3.6
+Sao Tome and Principe,2005,55.7
+Saudi Arabia,2005,16.3
+Senegal,2005,87.6
+Serbia,2005,9.0
+Seychelles,2005,13.8
+Sierra Leone,2005,193.2
+Singapore,2005,3.0
+Slovak Republic,2005,8.3
+Slovenia,2005,4.2
+Solomon Islands,2005,29.1
+"Somalia, Fed. Rep.",2005,173.2
+South Africa,2005,79.8
+South Sudan,2005,138.4
+Spain,2005,4.7
+Sri Lanka,2005,14.0
+St. Kitts and Nevis,2005,19.7
+St. Lucia,2005,18.5
+St. Vincent and the Grenadines,2005,22.8
+Sudan,2005,98.8
+Suriname,2005,26.5
+Sweden,2005,3.6
+Switzerland,2005,5.1
+Syrian Arab Republic,2005,19.8
+Tajikistan,2005,50.3
+Tanzania,2005,92.2
+Thailand,2005,17.2
+Timor-Leste,2005,88.0
+Togo,2005,102.4
+Tonga,2005,14.8
+Trinidad and Tobago,2005,26.9
+Tunisia,2005,21.6
+Turkiye,2005,25.3
+Turkmenistan,2005,52.6
+Turks and Caicos Islands,2005,8.9
+Tuvalu,2005,38.1
+Uganda,2005,106.5
+Ukraine,2005,14.5
+United Arab Emirates,2005,9.8
+United Kingdom,2005,6.0
+United States,2005,8.0
+Uruguay,2005,14.4
+Uzbekistan,2005,45.2
+Vanuatu,2005,24.5
+"Venezuela, RB",2005,18.5
+Viet Nam,2005,25.4
+West Bank and Gaza,2005,26.0
+"Yemen, Rep.",2005,70.6
+Zambia,2005,102.7
+Zimbabwe,2005,91.6
+Afghanistan,2024,53.0
+Albania,2024,9.2
+Algeria,2024,21.6
+Andorra,2024,2.5
+Angola,2024,49.0
+Antigua and Barbuda,2024,9.1
+Argentina,2024,9.5
+Armenia,2024,9.6
+Australia,2024,3.6
+Austria,2024,3.3
+Azerbaijan,2024,17.9
+"Bahamas, The",2024,12.4
+Bahrain,2024,8.8
+Bangladesh,2024,30.5
+Barbados,2024,9.8
+Belarus,2024,2.3
+Belgium,2024,3.7
+Belize,2024,12.7
+Benin,2024,74.7
+Bhutan,2024,17.2
+Bolivia,2024,15.7
+Bosnia and Herzegovina,2024,6.9
+Botswana,2024,33.3
+Brazil,2024,14.2
+British Virgin Islands,2024,12.4
+Brunei Darussalam,2024,9.9
+Bulgaria,2024,5.7
+Burkina Faso,2024,74.9
+Burundi,2024,47.1
+Cabo Verde,2024,11.1
+Cambodia,2024,18.4
+Cameroon,2024,64.8
+Canada,2024,5.4
+Central African Republic,2024,89.7
+Chad,2024,97.3
+Chile,2024,6.8
+China,2024,5.7
+Colombia,2024,11.5
+Comoros,2024,39.0
+"Congo, Dem. Rep.",2024,89.7
+"Congo, Rep.",2024,39.1
+Costa Rica,2024,10.4
+Cote d'Ivoire,2024,64.5
+Croatia,2024,5.6
+Cuba,2024,8.6
+Cyprus,2024,5.0
+Czechia,2024,2.6
+Denmark,2024,4.0
+Djibouti,2024,48.9
+Dominica,2024,35.7
+Dominican Republic,2024,30.6
+Ecuador,2024,12.9
+"Egypt, Arab Rep.",2024,22.4
+El Salvador,2024,10.0
+Equatorial Guinea,2024,68.0
+Eritrea,2024,34.3
+Estonia,2024,2.0
+Eswatini,2024,45.1
+Ethiopia,2024,44.5
+Fiji,2024,29.1
+Finland,2024,2.4
+France,2024,4.3
+Gabon,2024,32.6
+"Gambia, The",2024,42.4
+Georgia,2024,8.6
+Germany,2024,3.7
+Ghana,2024,35.9
+Greece,2024,3.8
+Grenada,2024,18.0
+Guatemala,2024,20.5
+Guinea,2024,92.1
+Guinea-Bissau,2024,67.3
+Guyana,2024,25.2
+Haiti,2024,52.8
+Honduras,2024,15.0
+Hungary,2024,3.7
+Iceland,2024,2.8
+India,2024,26.6
+Indonesia,2024,17.7
+"Iran, Islamic Rep.",2024,11.3
+Iraq,2024,21.8
+Ireland,2024,3.9
+Israel,2024,3.3
+Italy,2024,2.7
+Jamaica,2024,17.8
+Japan,2024,2.4
+Jordan,2024,12.9
+Kazakhstan,2024,9.4
+Kenya,2024,38.8
+Kiribati,2024,53.1
+"Korea, Dem. People's Rep.",2024,16.7
+"Korea, Rep.",2024,2.8
+Kosovo,2024,8.7
+Kuwait,2024,8.1
+Kyrgyz Republic,2024,16.8
+Lao PDR,2024,29.4
+Latvia,2024,2.5
+Lebanon,2024,17.6
+Lesotho,2024,60.0
+Liberia,2024,86.4
+Libya,2024,9.8
+Lithuania,2024,3.4
+Luxembourg,2024,2.2
+Madagascar,2024,62.4
+Malawi,2024,48.8
+Malaysia,2024,8.3
+Maldives,2024,5.4
+Mali,2024,73.0
+Malta,2024,5.3
+Marshall Islands,2024,26.7
+Mauritania,2024,36.9
+Mauritius,2024,15.4
+Mexico,2024,13.1
+"Micronesia, Fed. Sts.",2024,22.4
+Moldova,2024,16.5
+Monaco,2024,2.7
+Mongolia,2024,13.4
+Montenegro,2024,2.4
+Morocco,2024,15.7
+Mozambique,2024,59.4
+Myanmar,2024,36.9
+Namibia,2024,39.5
+Naoero,2024,8.3
+Nepal,2024,25.1
+Netherlands,2024,3.9
+New Zealand,2024,4.7
+Nicaragua,2024,11.2
+Niger,2024,110.7
+Nigeria,2024,115.6
+North Macedonia,2024,2.8
+Norway,2024,2.5
+Oman,2024,10.3
+Pakistan,2024,56.0
+Palau,2024,21.4
+Panama,2024,15.3
+Papua New Guinea,2024,39.4
+Paraguay,2024,16.3
+Peru,2024,12.9
+Philippines,2024,26.5
+Poland,2024,4.2
+Portugal,2024,3.2
+Qatar,2024,5.9
+Romania,2024,7.3
+Russian Federation,2024,5.2
+Rwanda,2024,37.7
+Samoa,2024,14.9
+San Marino,2024,1.3
+Sao Tome and Principe,2024,13.6
+Saudi Arabia,2024,6.0
+Senegal,2024,36.5
+Serbia,2024,5.4
+Seychelles,2024,14.0
+Sierra Leone,2024,90.5
+Singapore,2024,2.7
+Slovak Republic,2024,6.3
+Slovenia,2024,2.3
+Solomon Islands,2024,20.0
+"Somalia, Fed. Rep.",2024,101.1
+South Africa,2024,35.1
+South Sudan,2024,96.7
+Spain,2024,3.2
+Sri Lanka,2024,5.9
+St. Kitts and Nevis,2024,15.9
+St. Lucia,2024,17.2
+St. Vincent and the Grenadines,2024,11.3
+Sudan,2024,61.6
+Suriname,2024,15.8
+Sweden,2024,2.4
+Switzerland,2024,3.9
+Syrian Arab Republic,2024,18.4
+Tajikistan,2024,28.1
+Tanzania,2024,37.0
+Thailand,2024,9.0
+Timor-Leste,2024,47.6
+Togo,2024,56.1
+Tonga,2024,9.5
+Trinidad and Tobago,2024,18.8
+Tunisia,2024,12.1
+Turkiye,2024,9.6
+Turkmenistan,2024,39.0
+Turks and Caicos Islands,2024,4.7
+Tuvalu,2024,19.2
+Uganda,2024,48.7
+Ukraine,2024,7.9
+United Arab Emirates,2024,4.8
+United Kingdom,2024,4.7
+United States,2024,6.5
+Uruguay,2024,7.4
+Uzbekistan,2024,13.4
+Vanuatu,2024,17.1
+"Venezuela, RB",2024,24.2
+Viet Nam,2024,17.3
+West Bank and Gaza,2024,37.9
+"Yemen, Rep.",2024,38.1
+Zambia,2024,48.4
+Zimbabwe,2024,64.7

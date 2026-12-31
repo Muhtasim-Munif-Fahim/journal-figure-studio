@@ -15,6 +15,16 @@
 >
 > Q1 is an indexing classification, not a figure specification. This toolkit does not claim blanket Q1 or journal compliance. Use a named journal profile created from the target journal's current official author instructions before submission.
 
+## Example
+
+![Four-panel figure on under-5 mortality: trends in five South Asian countries, regional medians, income, and the share of countries below each rate](assets/under5-mortality.png)
+
+This tool drew the figure from public World Bank data (CC BY 4.0). The data, the script that fetched it and the figure request are in [`examples/under5_mortality/`](examples/under5_mortality/):
+
+```bash
+render-figure --request examples/under5_mortality/figure_request.yaml
+```
+
 ## Why this exists
 
 Most research figures are assembled late, manually, and without enough
@@ -265,6 +275,7 @@ assets/
   profiles/                    Universal and field-level profile registry
 scripts/                       Validation, rendering, packaging, and audit CLIs
 references/                    Profile and design guidance
+examples/                      Example data, scripts, and figure requests
 tests/                         Regression tests for profiles and packages
 SKILL.md                       Instructions used by Codex when the skill triggers
 ```

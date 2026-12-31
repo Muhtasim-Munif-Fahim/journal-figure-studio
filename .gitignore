@@ -25,3 +25,4 @@ __pycache__/
 
 # Output of the example request (assets/figure_request.example.yaml)
 assets/figures/
+examples/under5_mortality/figures/

@@ -1,0 +1,55 @@
+figure_id: under5-mortality
+research_field: social_economics
+profile: social_economics
+layout: double
+panel_layout: 2x2
+data_paths:
+  - trend.csv
+  - regions.csv
+  - income.csv
+  - years.csv
+analysis_script: get_data.py
+claim: "In 2024 the median rate was 3.9 in Europe & Central Asia and 48.9 in Sub-Saharan Africa, and 66 of 196 countries were above the SDG target of 25 deaths per 1,000 live births."
+caption_takeaway: "Under-5 mortality fell in every world region between 1990 and 2024."
+alt_text: "Four panels on under-5 mortality. Lines fall from 1990 to 2024 in five South Asian countries. Lollipops show the median country of seven world regions in 1990, 2005 and 2024, lowest in 2024 everywhere. Points show lower mortality in richer countries. Step curves show the share of countries below each rate in the same three years, with a dashed line at the SDG target of 25."
+figures:
+  - type: time_series
+    source: trend.csv
+    x: year
+    y: value
+    group: country
+    xlabel: "Year"
+    ylabel: "Deaths per 1,000 live births"
+    panel_title: "Five South Asian countries"
+  - type: lollipop
+    source: regions.csv
+    x: region
+    y: value
+    group: year
+    orientation: horizontal
+    lollipop: {size: 4}
+    xlabel: "Deaths per 1,000 live births"
+    ylabel: ""
+    legend: {position: lower right}
+    panel_title: "Median country in each region"
+  - type: scatter
+    source: income.csv
+    x: income
+    y: rate
+    x_scale: log
+    y_scale: log
+    xlabel: "GDP per capita (2021 international $)"
+    ylabel: "Deaths per 1,000 live births"
+    panel_title: "Income and mortality, 2024"
+  - type: cumulative
+    source: years.csv
+    x: value
+    y: value
+    group: year
+    xlabel: "Deaths per 1,000 live births"
+    ylabel: "Share of countries"
+    vline: 25
+    vline_label: "SDG target"
+    panel_title: "All countries, 1990, 2005 and 2024"
+output_dir: figures
+export_tiff: false

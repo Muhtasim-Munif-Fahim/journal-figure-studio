@@ -39,3 +39,8 @@ class TestExampleRequest:
             p = yaml.safe_load(path.read_text())
             ids.append(p.get("id", ""))
         assert len(ids) == len(set(ids)), "Duplicate profile IDs found"
+
+    def test_readme_example_passes_real_validation(self):
+        """The request behind the README figure must stay renderable."""
+        example = SKILL_ROOT / "examples" / "under5_mortality" / "figure_request.yaml"
+        assert validate_request(example) == []
