@@ -7,7 +7,7 @@
 
 `journal-figure-studio` is a Codex skill and Python toolkit for producing reproducible, publication-ready academic figure packages from real research outputs. It applies a cross-disciplinary scientific design system and a versioned profile registry to render figures at their final print width.
 
-> **Install (PyPI):** `pip install journal-figure-studio`  
+> **Install:** `git clone https://github.com/Muhtasim-Munif-Fahim/journal-figure-studio.git`, then `pip install -e ./journal-figure-studio`  
 > **CLI:** `render-figure`, `validate-request`, `check-package`, `create-profile`  
 > Multi-panel: `render-figure --request figure_request.yaml --panel-layout 2x2 --share-x --share-y`  
 
