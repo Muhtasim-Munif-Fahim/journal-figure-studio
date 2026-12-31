@@ -24,6 +24,7 @@ import pandas as pd
 import yaml
 from matplotlib.axes import Axes
 from matplotlib.patches import Rectangle
+from matplotlib.transforms import Bbox
 
 try:
     from scripts.common import (
@@ -2172,8 +2173,8 @@ def validate_figure_data(frame: Any, figure: dict[str, Any]) -> list[str]:
         if y_col and y_col in frame.columns:
             if not pd.api.types.is_numeric_dtype(frame[y_col]):
                 errors.append("ridge figures require a numeric y column")
-    if figure.get("orientation") and figure.get("type") not in {"bar", "ablation", "dumbbell"}:
-        errors.append("orientation is supported only for bar, ablation, and dumbbell figures")
+    if figure.get("orientation") and figure.get("type") not in {"bar", "ablation", "lollipop", "dumbbell"}:
+        errors.append("orientation is supported only for bar, ablation, lollipop, and dumbbell figures")
     if figure.get("drawstyle") and figure.get("type") not in LINE_FIGURE_TYPES:
         errors.append("drawstyle is supported only for line figures")
     if (figure.get("x_error") or figure.get("y_error")) and figure.get("type") != "scatter":
@@ -2374,6 +2375,21 @@ def draw(
             logger.warning("Could not add significance annotation: %s", exc)
 
 
+def _print_box(fig: Any) -> Bbox:
+    """Return the area to save: the full column width, trimmed only in height.
+
+    A plain tight box also trims the sides, which leaves the figure narrower
+    than the column width the profile promises.
+    """
+    content = fig.get_tightbbox().padded(plt.rcParams["savefig.pad_inches"])
+    return Bbox.from_extents(
+        min(0.0, content.x0),
+        content.y0,
+        max(fig.get_figwidth(), content.x1),
+        content.y1,
+    )
+
+
 def _render_figures(
     request: dict[str, Any],
     profile: dict[str, Any],
@@ -2504,11 +2520,16 @@ def _render_figures(
             export_formats.append("tiff")
         if request.get("export_svg") or "svg" in profile.get("formats", []):
             export_formats.append("svg")
+    box = _print_box(fig)
     for fmt in export_formats:
         if fmt == "pdf" or fmt == "svg":
-            fig.savefig(stem.with_suffix(f".{fmt}"))
+            fig.savefig(stem.with_suffix(f".{fmt}"), bbox_inches=box)
         else:
-            fig.savefig(stem.with_suffix(f".{fmt}"), dpi=profile["raster_dpi"])
+            fig.savefig(
+                stem.with_suffix(f".{fmt}"),
+                dpi=profile["raster_dpi"],
+                bbox_inches=box,
+            )
     plt.close(fig)
     created = [
         path
