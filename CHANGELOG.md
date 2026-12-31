@@ -3,9 +3,14 @@
 ## Unreleased
 
 ### Bug Fixes
+- Use the SPDX licence field: installs printed long warnings, and the old form ends on 18 February 2027
+- Saved figures keep the full column width of the profile. The sides were trimmed before, so single-column figures came out 0.1 to 1.2 inches too narrow and radar charts could not pass `check-package`
+- `orientation: horizontal` works for lollipop figures; the renderer refused what the request check allowed
 - Restore a clean mypy run after matplotlib stubs rejected violin bodies, legend proxies, twin-axis kwargs, and Q-Q quantile arrays
 
 ### Features
+- Example with public World Bank data in `examples/under5_mortality/`, shown in the README
+- Bring back `SKILL.md`, `references/figure-design.md` and `references/profile-registry.md`, which the README and the skill need
 - Journal column-width export presets (`single`, `1.5`, `double`) via `scripts.column_widths`. Colourblind palettes already exist, so this adds print-width presets instead of another palette helper. A 1.5-column width is the midpoint of single and double unless the profile or template sets it explicitly. Multi-panel grids keep that width as the overall print size.
 - Reusable `scripts.panel_layout` helper composes multi-panel packages (2x2 and other grids) at the selected profile's print width, fonts, and palette
 - Optional shared x/y axes (`sharex` / `sharey`) drop redundant labels on interior panels

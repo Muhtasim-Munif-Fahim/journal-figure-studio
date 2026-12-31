@@ -15,6 +15,16 @@
 >
 > Q1 is an indexing classification, not a figure specification. This toolkit does not claim blanket Q1 or journal compliance. Use a named journal profile created from the target journal's current official author instructions before submission.
 
+## Example
+
+![Four-panel figure on under-5 mortality: trends in five South Asian countries, regional medians, income, and the share of countries below each rate](assets/under5-mortality.png)
+
+This tool drew the figure from public World Bank data (CC BY 4.0). The data, the script that fetched it and the figure request are in [`examples/under5_mortality/`](examples/under5_mortality/):
+
+```bash
+render-figure --request examples/under5_mortality/figure_request.yaml
+```
+
 ## Why this exists
 
 Most research figures are assembled late, manually, and without enough
@@ -157,11 +167,21 @@ apply_column_preset(profile, "1.5")
 | Type | Typical use |
 | --- | --- |
 | `line`, `time_series`, `training_curve` | Ordered measurements, trends, and learning curves; optional uncertainty bands |
+| `area` | Filled series over an ordered axis, overlaid by group or stacked |
 | `calibration` | Predicted versus observed values with a perfect-calibration reference |
+| `roc_curve`, `pr_curve` | Binary classifiers from labels and scores, with the area under the curve or the average precision in the legend |
+| `survival` | Kaplan-Meier curves with confidence bands and censoring marks |
 | `bar`, `ablation` | Categorical comparisons; optional asymmetric error bars |
-| `scatter` | Pairwise relationships, optionally separated by group |
-| `distribution` | Category-wise distributions using box plots |
-| `forest` | Point estimates and confidence intervals around a null reference |
+| `lollipop`, `dumbbell` | Ranked values per category; two values per category joined by a line |
+| `waterfall` | Step-by-step contributions to a running total |
+| `radar` | Several measures of one or more series on a polar chart |
+| `scatter`, `hexbin` | Pairwise relationships, optionally separated by group; hexagonal bins for dense data |
+| `distribution`, `violin`, `boxen`, `strip` | Category-wise distributions as box plots, violins, letter-value plots, or jittered points |
+| `histogram`, `density`, `cumulative`, `ridge` | The shape of one variable, overall or by group |
+| `qq` | Quantiles against a normal or uniform distribution, or against a second sample |
+| `forest`, `funnel` | Point estimates and confidence intervals around a null reference; small-study effects in a meta-analysis |
+| `bland_altman` | Agreement between two measurement methods, with bias and limits of agreement |
+| `volcano` | Log-fold change against p-values with significance cut-offs |
 | `heatmap` | Matrix-valued results with a perceptually uniform color scale |
 
 Compose multiple empirical recipes into one publication package with the
@@ -200,7 +220,7 @@ To export SVG, add `svg` to the profile's `formats` list or set `export_svg: tru
 
 | Feature | Description |
 |---------|-------------|
-| **Figure types** | bar, ablation, line, time_series, training_curve, scatter, distribution, forest, heatmap, calibration |
+| **Figure types** | 30 types, listed under [Supported Empirical Recipes](#supported-empirical-recipes) |
 | **Column widths** | Export presets `single`, `1.5`, and `double` (`scripts.column_widths`); 1.5 is the midpoint unless a profile or template sets it |
 | **Multi-panel layout** | `figures` + `panel_layout` (`2x2`, `1x2`, …) with optional shared axes; overall width stays the selected column preset |
 | **Output formats** | PDF (vector), PNG (raster), TIFF (high-res raster), SVG (vector) |
@@ -226,7 +246,6 @@ Run the test suite after updating scripts or profiles:
 
 ```powershell
 python -m pytest -q
-python "C:\Users\Admin\.codex\skills\.system\skill-creator\scripts\quick_validate.py" .
 ```
 
 ## Design Principles
@@ -256,6 +275,7 @@ assets/
   profiles/                    Universal and field-level profile registry
 scripts/                       Validation, rendering, packaging, and audit CLIs
 references/                    Profile and design guidance
+examples/                      Example data, scripts, and figure requests
 tests/                         Regression tests for profiles and packages
 SKILL.md                       Instructions used by Codex when the skill triggers
 ```
